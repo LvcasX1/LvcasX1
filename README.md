@@ -11,16 +11,20 @@
 
 </div>
 
-```text
-> whoami
-Senior Full Stack engineer, 11+ years shipping production systems for Legaltech,
-Fintech and Insurance across LATAM. Now on the AI Engineer path: AI tools, agents,
-durable workflows (Temporal.io, Asynq) and LLM integrations (AWS Bedrock, VertexAI).
-Co-founder of CobraYa, an AI voice-agent platform for enterprise debt collection.
+```diff
+@@ lvcasx1@cygnvs.sh:~$ whoami @@
++ Senior Full Stack engineer, 11+ years shipping production systems for Legaltech,
++ Fintech and Insurance across LATAM. Now on the AI Engineer path: AI tools, agents,
++ durable workflows (Temporal.io, Asynq) and LLM integrations (AWS Bedrock, VertexAI).
++ Co-founder of CobraYa, an AI voice-agent platform for enterprise debt collection.
 
-> history | tail -4
-2024 - now   Co-Founder & Founding Engineer   CobraYa
-2022 - now   Software Engineer, R&D           Lemontech
-2019 - 2022  Full Stack Dev -> Tech Lead      Digital Factory
-2015 - 2019  Rails / Node dev                 Nnodes, Ibex, Watermelon
+@@ lvcasx1@cygnvs.sh:~$ history | tail -4 @@
++ 2024 - now   Co-Founder & Founding Engineer   CobraYa
++ 2022 - now   Software Engineer, R&D           Lemontech
++ 2019 - 2022  Full Stack Dev -> Tech Lead      Digital Factory
++ 2015 - 2019  Rails / Node dev                 Nnodes, Ibex, Watermelon
+
+@@ lvcasx1@cygnvs.sh:~$ cat /etc/motd @@
+- trust no one
++ the truth is out there
 ```
