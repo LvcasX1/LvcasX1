@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./neofetch.svg" alt="lvcasx1@cygnvs.sh — neofetch-style profile: Senior Software Engineer & Founder · Go, TypeScript, Ruby · Temporal.io, AWS Bedrock, VertexAI · 11+ years · The truth is out there" width="100%"/>
+<img src="./neofetch.svg?v=2" alt="lvcasx1@cygnvs.sh — neofetch-style profile: Senior Software Engineer & Founder · Go, TypeScript, Ruby · Temporal.io, AWS Bedrock, VertexAI · 11+ years · The truth is out there" width="100%"/>
 
 <br/>
 <br/>
