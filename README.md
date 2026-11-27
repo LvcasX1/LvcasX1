@@ -4,7 +4,6 @@
 
 <br/>
 <br/>
-<br/>
 
 [![Web](https://img.shields.io/badge/web-cygnvs.sh-1a6b2e?style=for-the-badge&labelColor=050a06)](https://cygnvs.sh)
 [![LinkedIn](https://img.shields.io/badge/linkedin-lucas--campos--x1-1a6b2e?style=for-the-badge&labelColor=050a06)](https://linkedin.com/in/lucas-campos-x1)
