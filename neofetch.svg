@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-label="neofetch-style profile for Lucas Campos (LvcasX1)">
+<defs>
+<filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.28"/></pattern>
+<radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.65"/></radialGradient>
+<style>
+text{font-family:"JetBrains Mono","Fira Code","DejaVu Sans Mono",Menlo,Consolas,monospace;font-size:14px;white-space:pre}
+.art{fill:#33ff66;font-size:16px} .ufo{fill:#9dffb5} .k{fill:#33ff66;font-weight:700} .v{fill:#c8ffd6} .dim{fill:#1f8f3c} .hdr{fill:#7dff9e;font-weight:700}
+.cur{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+.flick{animation:fl 6s infinite} @keyframes fl{0%,100%{opacity:1}48%{opacity:1}50%{opacity:.86}52%{opacity:1}}
+</style>
+</defs>
+<rect width="880" height="470" rx="12" fill="#050a06"/>
+<rect width="880" height="34" rx="12" fill="#0c1a0f"/><rect y="22" width="880" height="12" fill="#0c1a0f"/>
+<circle cx="22" cy="17" r="6" fill="#1f8f3c"/><circle cx="42" cy="17" r="6" fill="#2fbf55"/><circle cx="62" cy="17" r="6" fill="#33ff66"/>
+<text x="440" y="22" text-anchor="middle" class="dim">FBI-X-FILES://terminal — lvcasx1</text>
+<g filter="url(#glow)" class="flick">
+<text x="34" y="66"><tspan class="k">lvcasx1@cygnvs.sh</tspan><tspan class="v">:~$ neofetch</tspan></text>
+<text x="34" y="96" class="art" xml:space="preserve">██╗    ██╗  ██╗ ██╗</text>
+<text x="34" y="112" class="art" xml:space="preserve">██║    ╚██╗██╔╝███║</text>
+<text x="34" y="128" class="art" xml:space="preserve">██║     ╚███╔╝ ╚██║</text>
+<text x="34" y="144" class="art" xml:space="preserve">██║     ██╔██╗  ██║</text>
+<text x="34" y="160" class="art" xml:space="preserve">███████╗██╔╝ ██╗██║</text>
+<text x="34" y="176" class="art" xml:space="preserve">╚══════╝╚═╝  ╚═╝╚═╝</text>
+<text x="34" y="182" class="ufo" xml:space="preserve"></text>
+<text x="34" y="200" class="ufo" xml:space="preserve">       .-""""-.</text>
+<text x="34" y="218" class="ufo" xml:space="preserve">    .-'  o  o  '-.</text>
+<text x="34" y="236" class="ufo" xml:space="preserve">   (______________)</text>
+<text x="34" y="254" class="ufo" xml:space="preserve">       /  ||  \</text>
+<text x="34" y="272" class="ufo" xml:space="preserve">      /   ||   \</text>
+<text x="34" y="290" class="ufo" xml:space="preserve">     /    ||    \</text>
+<text x="290" y="96"><tspan class="hdr">lvcasx1</tspan><tspan class="v">@</tspan><tspan class="hdr">cygnvs.sh</tspan></text>
+<text x="290" y="116" class="dim">-----------------</text>
+<text x="290" y="136" xml:space="preserve"><tspan class="k">OS:</tspan><tspan x="386" class="v">Senior Software Engineer &amp; Founder</tspan></text>
+<text x="290" y="156" xml:space="preserve"><tspan class="k">Host:</tspan><tspan x="386" class="v">CobraYa (co-founder) · Lemontech (R&amp;D)</tspan></text>
+<text x="290" y="176" xml:space="preserve"><tspan class="k">Kernel:</tspan><tspan x="386" class="v">Go · TypeScript · Ruby</tspan></text>
+<text x="290" y="196" xml:space="preserve"><tspan class="k">Uptime:</tspan><tspan x="386" class="v">11+ years (since 2015)</tspan></text>
+<text x="290" y="216" xml:space="preserve"><tspan class="k">Packages:</tspan><tspan x="386" class="v">Temporal.io, Asynq, RabbitMQ, Lambda</tspan></text>
+<text x="290" y="236" xml:space="preserve"><tspan class="k">Shell:</tspan><tspan x="386" class="v">NodeJS, Rails, NextJS, GraphQL</tspan></text>
+<text x="290" y="256" xml:space="preserve"><tspan class="k">DE:</tspan><tspan x="386" class="v">MongoDB, PostgreSQL</tspan></text>
+<text x="290" y="276" xml:space="preserve"><tspan class="k">WM:</tspan><tspan x="386" class="v">AWS, GCP, Heroku, Docker</tspan></text>
+<text x="290" y="296" xml:space="preserve"><tspan class="k">AI:</tspan><tspan x="386" class="v">AWS Bedrock, VertexAI, Vapi, Telnyx</tspan></text>
+<text x="290" y="316" xml:space="preserve"><tspan class="k">Locale:</tspan><tspan x="386" class="v">Chile · Italy · ES/EN</tspan></text>
+<text x="290" y="336" xml:space="preserve"><tspan class="k">Terminal:</tspan><tspan x="386" class="v">Guitar since 2005, game collector</tspan></text>
+<text x="290" y="356" xml:space="preserve"><tspan class="k">Web:</tspan><tspan x="386" class="v">cygnvs.sh</tspan></text>
+<text x="290" y="376" xml:space="preserve"><tspan class="k">Truth:</tspan><tspan x="386" class="v">is out there</tspan></text>
+<rect x="290" y="404" width="30" height="16" fill="#020402"/>
+<rect x="320" y="404" width="30" height="16" fill="#0b2412"/>
+<rect x="350" y="404" width="30" height="16" fill="#114d22"/>
+<rect x="380" y="404" width="30" height="16" fill="#1f8f3c"/>
+<rect x="410" y="404" width="30" height="16" fill="#2fbf55"/>
+<rect x="440" y="404" width="30" height="16" fill="#33ff66"/>
+<rect x="470" y="404" width="30" height="16" fill="#7dff9e"/>
+<rect x="500" y="404" width="30" height="16" fill="#c8ffd6"/>
+<text x="34" y="448" xml:space="preserve"><tspan class="k">lvcasx1@cygnvs.sh</tspan><tspan class="v">:~$ echo $TRUTH  </tspan><tspan class="hdr">THE TRUTH IS OUT THERE</tspan><tspan class="k cur"> █</tspan></text>
+</g>
+<rect width="880" height="470" rx="12" fill="url(#scan)"/><rect width="880" height="470" rx="12" fill="url(#vig)"/>
+</svg>
