@@ -3,6 +3,8 @@
 <img src="./neofetch.svg" alt="lvcasx1@cygnvs.sh — neofetch-style profile: Senior Software Engineer & Founder · Go, TypeScript, Ruby · Temporal.io, AWS Bedrock, VertexAI · 11+ years · The truth is out there" width="100%"/>
 
 <br/>
+<br/>
+<br/>
 
 [![Web](https://img.shields.io/badge/web-cygnvs.sh-1a6b2e?style=for-the-badge&labelColor=050a06)](https://cygnvs.sh)
 [![LinkedIn](https://img.shields.io/badge/linkedin-lucas--campos--x1-1a6b2e?style=for-the-badge&labelColor=050a06)](https://linkedin.com/in/lucas-campos-x1)
