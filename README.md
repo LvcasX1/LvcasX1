@@ -2,9 +2,9 @@
 
 <img src="./neofetch.svg" alt="lvcasx1@cygnvs.sh — neofetch-style profile: Senior Software Engineer & Founder · Go, TypeScript, Ruby · Temporal.io, AWS Bedrock, VertexAI · 11+ years · The truth is out there" width="100%"/>
 
-[![Web](https://img.shields.io/badge/web-cygnvs.sh-33ff66?style=flat-square&labelColor=050a06)](https://cygnvs.sh)
-[![LinkedIn](https://img.shields.io/badge/linkedin-lucas--campos--x1-33ff66?style=flat-square&labelColor=050a06)](https://linkedin.com/in/lucas-campos-x1)
-[![Email](https://img.shields.io/badge/email-lucas.campos.j@protonmail.com-33ff66?style=flat-square&labelColor=050a06)](mailto:lucas.campos.j@protonmail.com)
+[![Web](https://img.shields.io/badge/web-cygnvs.sh-1a6b2e?style=for-the-badge&labelColor=050a06)](https://cygnvs.sh)
+[![LinkedIn](https://img.shields.io/badge/linkedin-lucas--campos--x1-1a6b2e?style=for-the-badge&labelColor=050a06)](https://linkedin.com/in/lucas-campos-x1)
+[![Email](https://img.shields.io/badge/email-lucas.campos.j@protonmail.com-1a6b2e?style=for-the-badge&labelColor=050a06)](mailto:lucas.campos.j@protonmail.com)
 
 </div>
 
